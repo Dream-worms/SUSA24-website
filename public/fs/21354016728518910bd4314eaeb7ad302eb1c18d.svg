@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" height="100%" overflow="visible" preserveAspectRatio="none" style="display: block;" viewBox="0 0 114.833 237.707" width="100%">
+<g filter="url(#filter0_d_0_1761)" id="Flattened">
+<path clip-rule="evenodd" d="M1.10507 17.7519C1.10507 8.23773 8.81485 0.524981 18.3253 0.524981H96.4986C106.009 0.524981 113.719 8.23773 113.719 17.7519V74.1884C114.044 74.1884 114.308 74.4524 114.308 74.778V102.264C114.308 102.59 114.044 102.854 113.719 102.854V219.955C113.719 229.469 106.009 237.182 96.4986 237.182H18.3253C8.81485 237.182 1.10507 229.469 1.10507 219.955V102.728C0.784155 102.722 0.525647 102.46 0.525647 102.138V85.5548C0.525647 85.2325 0.784155 84.9706 1.10507 84.9653V79.5604C0.783847 79.5554 0.524981 79.2933 0.524981 78.9708V62.1983C0.524981 61.8758 0.783847 61.6137 1.10507 61.6087V53.4069C0.783847 53.4019 0.524981 53.1399 0.524981 52.8173V45.0953C0.524981 44.7728 0.783847 44.5107 1.10507 44.5058V17.7519ZM18.3253 3.76568C10.604 3.76568 4.34453 10.0275 4.34453 17.7519V219.955C4.34453 227.679 10.604 233.941 18.3253 233.941H96.4986C104.22 233.941 110.479 227.679 110.479 219.955V17.7519C110.479 10.0275 104.22 3.76568 96.4986 3.76568H18.3253Z" fill="var(--fill-0, #F9FAFC)" fill-rule="evenodd"/>
+</g>
+<defs>
+<filter color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" height="237.707" id="filter0_d_0_1761" width="114.833" x="0" y="0">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" result="hardAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="0.26249"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.15 0"/>
+<feBlend in2="BackgroundImageFix" mode="normal" result="effect1_dropShadow_0_1761"/>
+<feBlend in="SourceGraphic" in2="effect1_dropShadow_0_1761" mode="normal" result="shape"/>
+</filter>
+</defs>
+</svg>
