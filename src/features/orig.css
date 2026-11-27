@@ -747,3 +747,14 @@
 html[data-reveal="observer"] .s24-orig [data-ap]:not(.is-inview) { opacity: 0; transform: var(--ap, none); }
 @keyframes s24o-caret { 50% { opacity: 0; } }
 .s24-orig .s24o-caret { display: inline-block; width: 2px; height: 1.1em; margin-left: 3px; vertical-align: middle; background: #fff; line-height: normal; animation: s24o-caret 1s steps(1) infinite; }
+
+/* 홈에 옮겨 둔 아이콘·모티프 화면: 페이지 루트용 최소 높이·흰 배경 해제 */
+.s24-orig.s24-brand > [data-breakpoint-id] { min-height: 0 !important; --content-min-height: 0; background-color: #000; }
+
+/* 모바일(~799) 지도 옵션 카드: 큰 칩 줄이 폰 화면 속 작은 칩 줄 위에 오도록 (데스크톱과 같은 비율) */
+.css-88n4yd, .css-sp2txy, .css-hxmskt { width: 284px !important; height: 48px !important; top: 169px !important; }
+.css-onj8hb { top: 183.5px !important; }
+/* AI 활동 패턴 분석: 점선 화살표가 새 화면의 TOP3 1번(경상북도 포항시…) 줄에서 시작되게 */
+.css-2amx1i { top: 557.9px !important; }
+.css-pcsd7s { top: 357.6px !important; }
+.css-2egqtd { top: 159.1px !important; }

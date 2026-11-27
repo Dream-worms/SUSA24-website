@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { Check, Copy, X } from "lucide-react";
 
-export const MAIL = "dreamworms.team@gmail.com";
+export const MAIL = "contact@dreamworms.kr";
 
 /* 도입 문의 창: 어디서든 openContact()로 연다. 적은 내용을 받는 주소로 메일을 바로 쓰게 해 준다. */
 const EVENT = "s24:contact";

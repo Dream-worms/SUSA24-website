@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router";
 import { ArrowUpRight } from "lucide-react";
-import { Footer, Header, Heading, MAILTO, Phone, Typewriter, contactClick } from "../components/site";
+import { Logo, Footer, Header, Heading, MAILTO, Phone, Typewriter, contactClick } from "../components/site";
 
 
 /* ------------------------------------------------------------------ 히어로: 파란 면 + 손에 든 수사24 */
@@ -62,7 +62,7 @@ function BeforeAfter() {
           <p className="mt-4 text-[18px] font-bold tracking-[-0.02em] text-white md:text-[22px]">바로 지도 위에, 시간순으로</p>
         </figcaption>
         <div className="mt-10 w-[200px] pb-12 md:w-[260px] md:pb-16">
-          <img src="/img/tobe-map.webp" alt="수사24 지도 위에 기지국 위치와 날짜별 타임라인이 표시된 화면" className="w-full" loading="lazy" />
+          <img src="/img/tobe-map-1127.webp" alt="수사24 지도 위에 기지국 위치와 날짜별 타임라인이 표시된 화면" className="w-full" loading="lazy" />
         </div>
       </figure>
     </div>
@@ -72,7 +72,7 @@ function BeforeAfter() {
 const steps = [
   { t: "필요한 정보 추출", d: "문서를 찍으면 위치정보만 골라내요", src: "/img/s-ocr-result.webp", alt: "문서에서 추출한 위치정보 목록 화면" },
   { t: "시계열 데이터 통합", d: "서로 다른 기록을 시간순으로", src: "/img/s-timeline.webp", alt: "날짜별 기지국 위치 타임라인 화면" },
-  { t: "지도 위 정보 연결", d: "장소와 활동 흐름을 한눈에", src: "/img/s-map-1km.webp", alt: "기지국 반경이 표시된 지도 화면" },
+  { t: "지도 위 정보 연결", d: "장소와 활동 흐름을 한눈에", src: "/img/s-map-info-1125.webp", alt: "기지국 반경과 날짜별 방문 기록이 표시된 지도 화면" },
 ];
 
 function DataProcessing() {
@@ -109,7 +109,7 @@ const tabs = [
     t: "주요 장소·시간대",
     d: "주요 관측 기지국을 비교하고, 반복 시간대와 패턴 변화를 확인해요.",
     shots: [
-      { src: "/img/s-chart.webp", alt: "기지국별 체류 시간대 그래프 화면" },
+      { src: "/img/s-chart-1125.webp", alt: "오늘 주요 타임라인 그래프와 누적 체류시간 TOP3 화면" },
       { src: "/img/s-map-05km.webp", alt: "기지국 반경 0.5km 지도 화면" },
     ],
   },
@@ -228,64 +228,6 @@ function Fieldwork() {
 
 /* ------------------------------------------------------------------ 현장의 목소리 (사용성 테스트) */
 
-function Voices() {
-  return (
-    <section>
-      {/* 꼭 필요했던 서비스 (기존 사이트에서 옮김) */}
-      <div className="relative isolate flex h-[200px] items-center justify-center overflow-hidden bg-[#0d1b33] md:h-[300px]">
-        <img src="/img/o/band.webp" alt="" className="s24-parallax absolute inset-x-0 -top-[40px] -z-10 h-[calc(100%+80px)] w-full object-cover" loading="lazy" />
-        <h2 className="reveal text-[26px] font-bold tracking-[-0.025em] text-white md:text-[36px]">꼭 필요했던 서비스</h2>
-      </div>
-
-      <div className="mx-auto max-w-[1200px] px-5 py-28 md:px-8 md:py-40">
-        <div className="mx-auto grid max-w-[900px] gap-8 sm:grid-cols-[1fr_0.85fr] md:gap-12">
-          <div className="reveal">
-            <img src="/img/o/booth.webp" alt="수사24 전시 부스" className="block h-auto w-full rounded-[24px]" style={{ aspectRatio: "1330 / 2364" }} loading="lazy" />
-            <p className="mt-10 text-[30px] font-bold leading-[1.45] tracking-[-0.03em] text-[#333d4b] md:text-[38px]">
-              수사
-              <br />
-              <span className="text-[#b0b8c1]">
-                위치추적부터
-                <br />
-                잠복 후 검거까지
-              </span>
-            </p>
-          </div>
-          <div className="reveal sm:pt-24">
-            <img src="/img/o/detective.webp" alt="휴대폰으로 수사24를 써 보는 형사" className="block h-auto w-full rounded-[24px]" style={{ aspectRatio: "16 / 9" }} loading="lazy" />
-            <p className="prose-ko mt-8 text-[16px] leading-[1.8] text-ink-3 md:text-[17px]">
-              수사24는 많은 시간과 인력이 소요되는 수사 업무의 부담을 줄이고, 추적 수사에 특화된 지도 기반 시스템과 AI 솔루션을 통해 경찰의 업무 효율과 수사 역량을 강화합니다.
-            </p>
-          </div>
-        </div>
-
-        <ul className="reveal-stagger mx-auto mt-24 grid max-w-[900px] gap-4 md:mt-32 md:grid-cols-2">
-          {[
-            { who: "김OO 형사", org: "경O 경찰청 소속", q: "지도 위에서 기지국 반경과 타임라인을 한눈에 볼 수 있어서 너무 유용합니다. 이것만 있어도 모든 형사들이 다 쓸 것 같은데요?" },
-            { who: "현장 형사", org: "사용성 테스트 참여", q: "위치추적자료 입력과 CCTV 탐문 업무를 대체할 수 있을 것 같습니다. 수사에 유용해요!" },
-          ].map((v) => (
-            <li key={v.who} className="s24-lift prose-ko rounded-[24px] border border-line bg-white p-7 md:p-8">
-              <figure>
-                <div className="flex items-start justify-between">
-                  <figcaption className="flex items-center gap-3">
-                    <img src="/img/o/smile.webp" alt="" className="h-10 w-10" loading="lazy" />
-                    <span>
-                      <span className="block text-[16px] font-semibold text-[#333d4b]">{v.who}</span>
-                      <span className="block text-[13px] text-ink-3">{v.org}</span>
-                    </span>
-                  </figcaption>
-                  <img src="/img/o/quote-mark.svg" alt="" className="h-6 w-auto opacity-10" loading="lazy" />
-                </div>
-                <blockquote className="mt-5 text-[16px] leading-[1.8] text-ink-2 md:text-[17px]">{v.q}</blockquote>
-              </figure>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
-  );
-}
-
 /* ------------------------------------------------------------------ 문의 · 푸터 */
 
 function Contact() {
@@ -295,12 +237,11 @@ function Contact() {
         <img src="/img/dark-hand.webp" alt="" className="absolute inset-0 -z-10 h-full w-full object-cover opacity-50" loading="lazy" />
         <div aria-hidden className="absolute inset-0 -z-10 bg-[#05080f]/60" />
         <div className="prose-ko mx-auto max-w-[40rem]">
-          <img src="/img/susa24-wordmark.svg" alt="수사24" className="mx-auto h-10 w-auto md:h-12" loading="lazy" />
+          <Logo className="mx-auto h-8 text-white md:h-10" />
           <p className="mt-10 text-[21px] font-bold leading-[1.6] tracking-[-0.025em] sm:text-[26px] md:text-[30px]">
-            데이터 추출·시계열화·시각화가 <br className="sm:hidden" />
-            필요한 <br className="hidden sm:block" />
-            특수·전문 분야, <br className="sm:hidden" />
-            도입을 함께 검토합니다
+            법률·진료·행정·컨설팅·안전관리 등 <br className="hidden sm:block" />
+            각 분야의 업무에 특화해 <br className="hidden sm:block" />
+            자동 문서화 및 통합 시각화 솔루션을 제공합니다.
           </p>
           <p className="mt-5 text-[16px] text-white/60 md:text-[18px]">제품 시연 · 시범도입 및 실증 · 기술 협업</p>
           <a href={MAILTO} onClick={contactClick} className="mt-12 inline-flex items-center gap-1.5 s24-press rounded-2xl bg-white px-7 py-3.5 text-[16px] font-semibold text-ink hover:bg-[#e8ebee]">
@@ -321,7 +262,6 @@ export default function Home() {
         <DataProcessing />
         <Analysis />
         <Fieldwork />
-        <Voices />
         <Contact />
       </main>
       <Footer />
